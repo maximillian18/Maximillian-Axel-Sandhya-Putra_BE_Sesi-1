@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Il Miglior Ristorante - Restoran Italia</title>
+    <link rel="stylesheet" href="style_menu.css"> 
+</head>
+<body>
+
+    <header class="header-container">
+        <div class="logo-name-wrapper">
+            <div>
+                <img src="pizza.png" alt="Logo Il Miglior Ristorante" class="logo pizza-spin"> 
+                <h1>Il Miglior Ristorante</h1>
+            </div>
+            <p>Rasa Otentik Italia di Meja Anda</p>
+        </div>
+    </header>
+
+    <div class="main-content-wrapper">
+
+        <div class="menu-section" id="makanan-utama">
+            <h2>Makanan Utama</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Menu</th>
+                        <th>Harga</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Spaghetti Carbonara</td>
+                        <td>Rp 45.000</td> 
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Tagliatelle</td>
+                        <td>Rp 48.000</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Fettuccine</td>
+                        <td>Rp 50.000</td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td>Pizza Margherita</td>
+                        <td>Rp 75.000</td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td>Lasagna al Forno</td>
+                        <td>Rp 50.000</td> 
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="menu-section" id="minuman">
+            <h2>Minuman</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Menu</th>
+                        <th>Harga</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Espresso</td>
+                        <td>Rp 30.000</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Limoncello</td>
+                        <td>Rp 35.000</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Hojicha Matcha</td>
+                        <td>Rp 60.000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="menu-section" id="dessert">
+            <h2>Dessert</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>No</th>
+                        <th>Nama Menu</th>
+                        <th>Harga</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Tiramisu Klasik</td>
+                        <td>Rp 50.000</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Vanilla Panna Cotta</td>
+                        <td>Rp 42.000</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Gelato (Pilihan Rasa)</td>
+                        <td>Rp 30.000</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="order-form-section">
+        <h2>Pesan Sekarang!</h2>
+        <form action="/submit-order" method="POST" class="order-form">
+            <div class="form-group">
+                <label for="nama">Nama Pelanggan:</label>
+                <input type="text" id="nama" name="nama_pelanggan" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email_pelanggan" required>
+            </div>
+
+            <div class="form-group">
+                <label for="catatan">Catatan Pesanan (Contoh: Pizza Margherita, 2 porsi Tiramisu):</label>
+                <textarea id="catatan" name="catatan_pesanan" rows="5" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Kirim Pesanan</button>
+        </form>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Il Miglior Ristorante. Proyek Demo Frontend. Hak Cipta <b>Dummy</b>.</p>
+        <p class="credit-text">Image Credit: <a href='https://pngtree.com/freepng/italy-pizza_17278247.html' target="_blank">Pizza PNG via Pngtree</a></p>
+    </footer>
+
+    <script>
+        document.querySelector('.order-form').addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            alert('Terima kasih! Pesanan Anda telah diterima. Kami akan menghubungi Anda segera. (DEMO)');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
